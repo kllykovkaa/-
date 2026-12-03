@@ -1,5 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Проверка окружения в VS Code: версия Python, библиотеки, файл данных. Запустите кнопкой ▶ первым."""
 import importlib
 import sys
 from pathlib import Path
